@@ -22,7 +22,7 @@
             android:name=".JarvisAccessibilityService"
             android:label="OWZAIN JARVIS Accessibility"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
-            android:exported="false">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.accessibilityservice.AccessibilityService" />
             </intent-filter>
@@ -35,7 +35,7 @@
             android:name=".JarvisNotificationListener"
             android:label="OWZAIN JARVIS Notification Access"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
-            android:exported="false">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService" />
             </intent-filter>
