@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OWZAIN JARVIS</string>
+    <string name="accessibility_description">Allows OWZAIN JARVIS to perform screen actions only when you explicitly request them.</string>
+</resources>
